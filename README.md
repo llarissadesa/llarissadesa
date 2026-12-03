@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hello, I'm Larissa Sá!</h1>
-  <a href="https://github.com/SEU-USUARIO/SEU-USUARIO/blob/main/README.pt-br.md">
+  <a href="https://github.com/llarissadesa/llarissadesa/blob/main/README.pt-br.md">
     <img src="https://img.shields.io/badge/Ler_em_Português-555555?style=for-the-badge" alt="Ler em Português"/>
   </a>
 </div>
