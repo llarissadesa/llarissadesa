@@ -14,7 +14,7 @@ Systems Analysis and Development student seeking an entry-level or internship op
 
 <a href="https://linkedin.com/in/alarissadesa"><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:contato.larissadesa@gmail.com"><img src="https://img.shields.io/badge/MAIL-ffffff?style=for-the-badge&Color=black" alt="Mail"/></a>
-<a href="https://drive.google.com/file/d/1yXoONjxubAuherUUc1dj1AIgV5lEJkUh/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-ffffff?style=for-the-badge" alt="Resume"/></a>
+<a href="https://drive.google.com/file/d/1FAM-30Hc3s4cHqCMciKAQn0g1p27f2aU/view?usp=drive_link"><img src="https://img.shields.io/badge/RESUME-ffffff?style=for-the-badge" alt="Resume"/></a>
 <a href="https://www.credly.com/users/larissadesa" target="_blank"><img src="https://img.shields.io/badge/CREDLY-ffffff?style=for-the-badge" alt="Credly"/>
 </a>
 
