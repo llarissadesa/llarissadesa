@@ -14,7 +14,7 @@ Estudante de Análise e Desenvolvimento de Sistemas em busca de oportunidade jú
 
 <a href="https://linkedin.com/in/alarissadesa"><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="mailto:contato.larissadesa@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-ffffff?style=for-the-badge&Color=black" alt="E-mail"/></a>
-<a href="https://drive.google.com/file/d/1yXoONjxubAuherUUc1dj1AIgV5lEJkUh/view?usp=sharing"><img src="https://img.shields.io/badge/CURRÍCULO-ffffff?style=for-the-badge" alt="Currículo"/></a>
+<a href="https://drive.google.com/file/d/1VTQmmdrH8NDcquTF3GTsNMNaCBU8VRev/view?usp=drive_link"><img src="https://img.shields.io/badge/CURRÍCULO-ffffff?style=for-the-badge" alt="Currículo"/></a>
 <a href="https://www.credly.com/users/larissadesa" target="_blank"><img src="https://img.shields.io/badge/CREDLY-ffffff?style=for-the-badge" alt="Credly"/>
 </a>
 
